@@ -225,6 +225,7 @@
 ## LLM-Aided Visual Reasoning
 |  Title  |   Venue  |   Date   |   Code   |   Demo   |
 |:--------|:--------:|:--------:|:--------:|:--------:|
+| ![Star](https://img.shields.io/github/stars/neuroailab/psi-0.6.svg?style=social&label=Star) <br> [**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model**](https://arxiv.org/abs/2610.32177) | arXiv | 2026-10-23 | [Github](https://github.com/neuroailab/psi-0.6) | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) |
 | [**AWT: Transferring Vision-Language Models via Augmentation, Weighting, and Transportation**](https://proceedings.neurips.cc/paper_files/paper/2024/hash/2d4eaf042567f1c03c086103cc154c1f-Abstract-Conference.html) | NeurIPS 2024 | 2024-07-05 | [Github](https://github.com/MCG-NJU/AWT) | - |
 | ![Star](https://img.shields.io/github/stars/StevenGrove/GPT4Tools.svg?style=social&label=Star) <br> [**GPT4Tools: Teaching Large Language Model to Use Tools via Self-instruction**](https://arxiv.org/pdf/2305.18752.pdf) <br> | arXiv | 2023-05-30 | [Github](https://github.com/StevenGrove/GPT4Tools) | [Demo](https://c60eb7e9400930f31b.gradio.live/) | 
 | ![Star](https://img.shields.io/github/stars/weixi-feng/LayoutGPT.svg?style=social&label=Star) <br> [**LayoutGPT: Compositional Visual Planning and Generation with Large Language Models**](https://arxiv.org/pdf/2305.15393.pdf) <br> | arXiv | 2023-05-24 | [Github](https://github.com/weixi-feng/LayoutGPT) | - |
