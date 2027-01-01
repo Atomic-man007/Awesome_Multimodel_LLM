@@ -995,6 +995,10 @@ We build a decision flow for choosing LLMs or fine-tuned models~\protect\footnot
 
     *Lei Zhang et al.* ACM MM 2025. [[Paper](https://arxiv.org/abs/2507.18932)] [[GitHub](https://github.com/Zhanglei1103/MMESGBench)] 
 
+10. GameplayQA: **"GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents"**. ![](https://img.shields.io/badge/Dataset-blue)
+
+    *Yunzhe Wang et al.* ACL 2026. [[Paper](https://arxiv.org/abs/2603.24329)] [[GitHub](https://github.com/HATS-ICT/GameplayQA)] 
+
 #### Benchmark for Holistic Evaluation
 
 1. Big-bench: **"Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models"**. ![](https://img.shields.io/badge/Dataset-blue)
